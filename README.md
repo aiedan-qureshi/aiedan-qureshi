@@ -40,5 +40,5 @@
 ---
 
 ### 📫 Contact Me
-- **Email:** *(add later)*  
-- **Discord:** *(if you want)*  
+- **Email:** *qureshiaiedan.professional@gmail.com*  
+

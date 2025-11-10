@@ -1,16 +1,44 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Aiedan Qureshi 👋</h1>
 
-<!--
-**aiedan-qureshi/aiedan-qureshi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Computer Science Student • Python Learner • Designer  
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎓 Finished A-Levels in CS, Math & Physics  
+- 💻 Learning Python & Data Structures  
+- 🎨 Background in Graphic Design (Photoshop & Canva)  
+- ⚽ Football enthusiast  
+- 🎯 Goal: Become a skilled software developer & build real-world projects  
+
+---
+
+### 🛠 Tech Skills
+**Languages:** Python, HTML, CSS  
+**Tools:** GitHub, VS Code, Canva, Photoshop  
+**Learning:** Algorithms, OOP, Databases  
+
+---
+
+### 📂 Featured Projects
+> *(These will show once you create and pin your repos)*
+
+- ✅ Coming soon: Python learning projects  
+- ✅ Hackathon Prep Projects  
+- ✅ Data Structures practice (linked lists, trees, sorting)  
+
+---
+
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aiedan-qureshi&show_icons=true&theme=tokyonight" height="150">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aiedan-qureshi&layout=compact&theme=tokyonight" height="150">
+</p>
+
+---
+
+### 📫 Contact Me
+- **Email:** *(add later)*  
+- **Discord:** *(if you want)*  

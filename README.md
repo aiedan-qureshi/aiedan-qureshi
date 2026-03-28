@@ -23,7 +23,6 @@
 ---
 
 ### 📂 Featured Projects
-> *(These will show once you create and pin your repos)*
 
 - ✅ Coming soon: Python learning projects  
 - ✅ Hackathon Prep Projects  
